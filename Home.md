@@ -27,5 +27,9 @@ SYCL 2020 is a C++ language extension that allows you to write code that can run
 * [oneMKL](https://oneapi-src.github.io/oneMKL/onemkl-datatypes.html)
 * [levelzero](https://spec.oneapi.io/level-zero/latest/index.html)
 
+### awesome oneAPI
+
+oneAPI allows you to do so much with your hardware. From Deep Learning to Data Science to Visual computing - the community have been making enabling software for the world to see. The [awesome oneAPI repository](https://github.com/oneapi-community/awesome-oneapi) is a list of great projects. 
 
 
+### Code Library
