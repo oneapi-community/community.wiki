@@ -19,7 +19,7 @@ SYCL 2020 is a C++ language extension that allows you to write code that can run
 * [Sycl Tech Tutorials](https://sycl.tech/learn/)
 
 
-## User Documentation
+## Development Documentation
 * [oneDNN](https://oneapi-src.github.io/oneDNN/)
 * [oneTBB](https://oneapi-src.github.io/oneTBB/)
 * [oneDAL](https://github.com/oneapi-src/oneDAL)
