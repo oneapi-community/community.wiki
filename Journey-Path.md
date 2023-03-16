@@ -2,7 +2,7 @@
 
 The journey path is a starting point for possible projects that you might want to create. oneAPI enables all your hardware both GPU and CPU and makes it possible to come up with all kinds of interesting paths. Whether you are a data scientist, a physicist, an entrepreneur, or a student eager to learn something new - the oneAPI community will have a journey path for you. If you see a path that is missing, please let us know by creating an issue.
 
-## Data Scientist
+## Data Science
 
 The data scientist - working with large amounts of data that needs to be processed? oneAPI can help enable data science through the oneAPI Data Analytics toolkit. 
 
