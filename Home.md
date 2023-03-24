@@ -30,7 +30,7 @@ SYCL 2020 is a C++ language extension that allows you to write code that can run
 
 ### Onboarding
 
-Interested in joining our community? Looking help out in some way? Feel free to hit our issues area and pick up something that you might be interested in doing.
+Interested in joining our community? Looking to help out in some way? Feel free to hit our issues area and pick up something that you might be interested in doing.
 
 Check out our onboarding page for information on the oneAPI Community.
 
@@ -56,3 +56,6 @@ Journey paths are just a way to find the type of software you want to write with
 
 A repository of code samples for oneAPI
 * [oneAPI Samples](https://github.com/oneapi-src/oneAPI-samples)
+
+### Have Questions?
+If you have questions - feel free to create an issue and we'll try to help answer!
