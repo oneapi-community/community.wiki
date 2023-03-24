@@ -1,0 +1,1 @@
+To start a project, it'll be helpful to create a developer environment. We'll primarily be using Ubuntu 20.04 as our base OS. Don't see your OS? Help us make these pages more useful and contribute a tutorial on how to set up your development environment on your favorite Linux distro or on Windows or MacOS!
