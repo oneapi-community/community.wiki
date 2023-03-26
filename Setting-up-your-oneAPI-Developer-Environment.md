@@ -14,7 +14,7 @@ advantage of them.
 Table of Contents:
 1. [Quick Start](#Quick-Start) - This is a quick start with links to binary packaging and supports
    multiple environments like Linux, MacOS, and Windows.
-2. [Building a developer environment from source using DPC++ compiler](wiki/Build-with-DPCPlusPlus) Build
+2. [Building a developer environment from source using DPC++ compiler](Build-with-DPCPlusPlus) Build
    a complete build environment on Linux in a container with all open source components.
 
 ## Quick Start
