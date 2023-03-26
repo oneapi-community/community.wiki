@@ -42,14 +42,16 @@ You will be in a container that is running Ubuntu 20.04.
 You will need to create a workspace. This workspace is where you are going to have all the SYCL libraries
 and compiler binaries. You'll be setting up an LD_LIBRARY_PATH to point at this space.
 
-`$ mkdir sycl_workspace`
-`$ cd sycl_workspace`
-`export DPCPP_HOME=\`pwd\``
-`$ git clone https://github.com/intel/llvm -b sycl`
+``````
+$ mkdir sycl_workspace
+$ cd sycl_workspace
+export DPCPP_HOME=\`pwd\`
+$ git clone https://github.com/intel/llvm -b sycl
 
 Now to configure the build:
 `$ python $DPCPP_HOME/llvm/buildbot/configure.py`
 `$ python $DPCPP_HOME/llvm/buildbot/compile.py`
+``````
 
 Wait till the build is done.
 
