@@ -1,35 +1,39 @@
 # Build environment using all open source components using DPC++
 
-This is a tutorial on how to set up your build environment using the DPC++ compiler using only components
-from Github. One caveat is that there are some binary links that you need to be aware of.
+This is a tutorial on how to set up your build environment using the DPC++
+compiler using only components from Github. One caveat is that there are
+some binary links that you need to be aware of.
 
-Currently, this tutorial only supports a Linux distribution. However, it should work on WSL2. If there are
-build issues, please file an issue.
+Currently, this tutorial only supports a Linux distribution. However, it
+should work on WSL2. If there are build issues, please file an issue.
 
 ## Setting things up
 
-### Prequisites
+### Prerequisites
 
 * A Linux distribution that supports distrobox, systemd, podman 
 * [Distrobox](https://github.com/89luca89/distrobox/blob/main/docs/README.md)
 
-Alternatively, Ubuntu LTS 20.04 is your base OS or already in a container or running bare metal.
+Alternatively, Ubuntu LTS 20.04 is your base OS or already in a container
+or running bare metal.
 
 
 ### Distrobox
 
-Most distribution should have packaged distrobox - if not, feel free to install it from https://github.com/89luca89/distrobox on your distribution.
+Most distribution should have packaged distrobox - if not, feel free to
+install it from https://github.com/89luca89/distrobox on your distribution.
 
 Whether distrobox supports your distro - you can check out distrobox [Host
 Distro](https://github.com/89luca89/distrobox/blob/main/docs/compatibility.md#host-distros)
 
-These steps were tested on Fedora Silverblue.
+These steps were tested on Fedora SilverBlue.
 
 You can complete skip the distrobox method if you are running Ubuntu LTS 20.04.
 
 ### Setting up the container
 
-Assuming that you have distrobox installed. Let's get started. Pull up a Linux shell.
+Assuming that you have distrobox installed. Let's get started. Pull up a
+Linux shell.
 
 Create the container by:
 
@@ -42,8 +46,9 @@ You will be in a container that is running Ubuntu 20.04.
 
 ### Build the DPC++ Compiler
 
-You will need to create a workspace. This workspace is where you are going to have all the SYCL libraries
-and compiler binaries. You'll be setting up an LD_LIBRARY_PATH to point at this space.
+You will need to create a workspace. This workspace is where you are going
+to have all the SYCL libraries and compiler binaries. You'll be setting up
+an LD_LIBRARY_PATH to point at this space.
 
 ``````
 $ mkdir sycl_workspace
@@ -58,14 +63,14 @@ Now to configure the build:
 
 Wait till the build is done.
 
-We should have a compiler, but we don't have the basic oneAPI libraries. 
+We should have a compiler, but we don't have the basic oneAPI libraries.
 
-We first need to install our low level runtimes: the things that
-recognizes accelerators. For now, we'll use the ones that recognize the
-x86 Intel processors as that is what is on my laptop right now.
+We first need to install our low level runtimes: the things that recognizes
+accelerators. For now, we'll use the ones that recognize the x86 Intel
+processors as that is what is on my laptop right now.
 
-We will first need to identify the latest versions of the runtimes we
-need to download. You need to look this up in the
+We will first need to identify the latest versions of the
+runtimes we need to download. You need to look this up in the
 [dependency.conf](https://github.com/intel/llvm/blob/sycl/buildbot/dependency.conf).
 
 Now to install the libraries:
@@ -113,10 +118,10 @@ $ sudo bash
 ``````
 
 
-We'll need to refernec soem of the libraries in the oneTBB directory in
-our build. There will be new versions all the time. In order to keep
-this documentation relevant and not have to constantly update - there
-will be a 'version' placeholder for the actual version.
+We'll need to reference some of the libraries in the oneTBB directory in
+our build. There will be new versions all the time. In order to keep this
+documentation relevant and not have to constantly update - there will be a
+'version' placeholder for the actual version.
 
 ``````
 # ln -s /opt/intel/oneapi-tbb-<tbb_version>/lib/intel64/gcc4.8/libtbb.so /opt/intel/oclfpgaemu_<fpga_version>/x64
@@ -146,7 +151,8 @@ Run this test as yourself not root.
 $ python $DPCPP_HOME/llvm/buildbot/check.py
 ``````
 
-If you've come back with no failures then the build enivronment is correctly setup.
+If you've come back with no failures then the build environment is correctly
+setup.
 
 
 ### Using the build environment
@@ -214,9 +220,12 @@ $ clang++ -fsycl simple-sycl-app.cpp -o simple-sycl-app
 
 ### Automatically setting up the container to set up the SYCL environment
 
-You will recall that we had to set up some environment variables to make everything work. Specifically, we needed setup some paths so that you an find the DPC++ compiler.
+You will recall that we had to set up some environment variables to make
+everything work. Specifically, we needed setup some paths so that you an
+find the DPC++ compiler.
 
-If you set up this environment using distrobox instead of a VM/bare metal install of Ubuntu 20.04.
+If you set up this environment using distrobox instead of a VM/bare metal
+install of Ubuntu 20.04.
 
 Use a fresh terminal or exit out of the container.
 
@@ -240,9 +249,12 @@ Linux oneapi.fedora 6.0.13-300.fc37.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Dec 14 16:
 
 You will notice that after "Linux" when you are in the container, there is a "oneapi" prefix to fedora.
 
-We can take advantage of that. Let's make sure that when we enter the container that we can set things up from the shell perspective to be ready to write SYCL code.
+We can take advantage of that. Let's make sure that when we enter the
+container that we can set things up from the shell perspective to be ready
+to write SYCL code.
 
-Exit out of your container or use a fresh terminal and add this to your .bashrc:
+Exit out of your container or use a fresh terminal and add this to your
+.bashrc:
 
 ``````
 if [ $oneapi -gt 0 ]; then
@@ -258,7 +270,8 @@ Replace all paths with correct paths set in DPCPP_HOME from the beginning.
 
 ### Conclusion
 
-You've successfully completed building your own oneAPI environment. Things didn't work out for you? Please file an
-issue with details of the OS and what problem you've encountered.
+You've successfully completed building your own oneAPI environment. Things
+didn't work out for you? Please file an issue with details of the OS and
+what problem you've encountered.
 
 
