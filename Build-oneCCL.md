@@ -21,4 +21,4 @@ Then start the build like so:
 The build should complete successfully, in addition it runs unit tests as
 well. So you should see a complete test through the bill.
 
-You should have a full build of the oneCCl library at this point.
+You should have a full build of the oneCCl library.
