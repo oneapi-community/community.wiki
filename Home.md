@@ -4,7 +4,7 @@ This wiki will help you get on the nurture path on bringing your ideas to life u
 
 ## SYCL
 
-SYCL 2020 is a C++ language extension that allows you to write code that can run on any accelerator. SYCL is a industry standard administered by the [Khronos Group](https://www.khronos.org/sycl/). As SYCL is a standard - there are many implementations of the standard by many companies.
+SYCL 2020 is a C++ language extension that allows you to write code that can run on any accelerator. SYCL is an industry standard administered by the [Khronos Group](https://www.khronos.org/sycl/). As SYCL is a standard - there are many implementations of the standard by many companies.
 
 * [Codeplay ComputeCpp](https://developer.codeplay.com/home/)
 * [Intel oneAPI Data Parallel C++](https://www.intel.com/content/www/us/en/developer/tools/oneapi/data-parallel-c-plus-plus.html#gs.0k3wn8)
