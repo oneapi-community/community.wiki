@@ -34,24 +34,6 @@ Interested in joining our community? Looking to help out in some way? Feel free 
 
 Check out our onboarding page for information on the oneAPI Community.
 
-
-### awesome oneAPI
-
-oneAPI allows you to do so much with your hardware. From Deep Learning to Data Science to Visual computing - the community have been making enabling software for the world to see. The [awesome oneAPI repository](https://github.com/oneapi-community/awesome-oneapi) is a list of great projects. 
-
-### Journey Paths
-
-Journey paths are just a way to find the type of software you want to write with oneAPI and it will help you how to put it together.
-
-* AI - Data Science
-* AI - Natural Language Processing
-* AI - Visual Processing
-* AI - Deep Learning
-* AI - Machine Learning
-* AI - Machine Learning - Neural Networks
-* Parallel Computation
-* Simulations
-
 ### Code Library
 
 A repository of code samples for oneAPI
