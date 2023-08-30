@@ -27,6 +27,10 @@ SYCL 2020 is a C++ language extension that allows you to write code that can run
 * [oneMKL](https://oneapi-src.github.io/oneMKL/onemkl-datatypes.html)
 * [levelzero](https://spec.oneapi.io/level-zero/latest/index.html)
 
+### Porting from CUDA to SYCL
+Without a doubt CUDA is the primary language that most have used for HPC and AI. You can port your project from CUDA to oneAPI and be able to run your code on multiple types of accelerators! You can start here:
+
+* [Syclomatic Portal Page](https://github.com/oneapi-src/SYCLomatic)
 
 ### Onboarding
 
