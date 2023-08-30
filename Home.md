@@ -38,6 +38,7 @@ Check out our onboarding page for information on the oneAPI Community.
 
 A repository of code samples for oneAPI
 * [oneAPI Samples](https://github.com/oneapi-src/oneAPI-samples)
+* [Awesome oneAPI](https://github.com/oneapi-community/awesome-oneapi)
 
 ### Have Questions?
 If you have questions - feel free to create an issue and we'll try to help answer!
